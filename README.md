@@ -25,7 +25,7 @@
 <h3 align="left">Featured projects:</h3>
 
 - **[nestjs-oib-validator](https://github.com/Petra-Belobrk/nestjs-oib-validator)** — Croatian OIB validation for NestJS, published on [npm](https://www.npmjs.com/package/nestjs-oib-validator). Provides an `@IsOIB()` `class-validator` decorator with ISO 7064 MOD 11,10 check-digit verification that plugs straight into Nest's `ValidationPipe`. Fully typed, with CI.
-- - **[e-commerce](https://github.com/Petra-Belobrk/e-commerce)** — Full-stack shop in a Turborepo monorepo: NestJS API with Prisma and PostgreSQL, Stripe payments, and a Next.js storefront.
+- **[e-commerce](https://github.com/Petra-Belobrk/e-commerce)** — Full-stack shop in a Turborepo monorepo: NestJS API with Prisma and PostgreSQL, Stripe payments, and a Next.js storefront.
  
 <h3 align="left">roadmap.sh backend projects:</h3>
 
