@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Petra Mlinarević</h1>
-<h3 align="center">Backend developer from Croatia · 5+ years · Node.js / TypeScript</h3>
+<h3 align="center">Backend developer from Croatia · 6+ years · Node.js / TypeScript</h3>
 
 <p align="center">I build REST and GraphQL APIs, design relational schemas, and ship containerized backends.</p>
 
@@ -22,9 +22,26 @@
 <a href="https://www.linkedin.com/in/petra-mlinarevic/" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="petra-mlinarevic" height="30" width="40" /></a>
 </p>
 
-<h3 align="left">Featured project:</h3>
+<h3 align="left">Featured projects:</h3>
 
 - **[nestjs-oib-validator](https://github.com/Petra-Belobrk/nestjs-oib-validator)** — Croatian OIB validation for NestJS, published on [npm](https://www.npmjs.com/package/nestjs-oib-validator). Provides an `@IsOIB()` `class-validator` decorator with ISO 7064 MOD 11,10 check-digit verification that plugs straight into Nest's `ValidationPipe`. Fully typed, with CI.
+- - **[e-commerce](https://github.com/Petra-Belobrk/e-commerce)** — Full-stack shop in a Turborepo monorepo: NestJS API with Prisma and PostgreSQL, Stripe payments, and a Next.js storefront.
+ 
+<h3 align="left">roadmap.sh backend projects:</h3>
+
+The first nine of the 20 [roadmap.sh backend project ideas](https://roadmap.sh/backend/project-ideas), each built in NestJS and TypeScript.
+
+| # | Project | Stack |
+|---|---|---|
+| 1 | [Personal Blogging Platform API](https://github.com/Petra-Belobrk/personal-blogging-API) | NestJS, Prisma, PostgreSQL |
+| 2 | [To-Do List API](https://github.com/Petra-Belobrk/to-do-list-API) | NestJS, Prisma, PostgreSQL, Better Auth |
+| 3 | [Weather API Wrapper Service](https://github.com/Petra-Belobrk/weather-API) | NestJS, Redis caching, Visual Crossing API |
+| 4 | [Expense Tracker API](https://github.com/Petra-Belobrk/expense-tracker) | NestJS, MongoDB, Better Auth, Next.js client |
+| 5 | [Markdown Note-taking App](https://github.com/Petra-Belobrk/notes-api) | NestJS, Prisma, SQLite, LanguageTool |
+| 6 | [URL Shortening Service](https://github.com/Petra-Belobrk/url-shortening) | NestJS, Prisma, SQLite |
+| 7 | [Real-time Polling App](https://github.com/Petra-Belobrk/polling-app) | NestJS, Socket.IO, CLI client |
+| 8 | [Simple E-commerce API](https://github.com/Petra-Belobrk/e-commerce) | NestJS, Prisma, PostgreSQL, Stripe, Next.js storefront |
+| 9 | [Fitness Workout Tracker](https://github.com/Petra-Belobrk/workout-tracker) | NestJS, Prisma, PostgreSQL, Better Auth, Next.js client |
 
 <h3 align="left">Core stack:</h3>
 <p align="left">
